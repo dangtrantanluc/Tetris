@@ -1,0 +1,48 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+h2 {
+    color: #fc007f;
+    text-shadow: 1px 1px 2px #000;
+}
+
+#timer {
+    font-size: 24px;
+    color: #333;
+}
+
+table.board {
+    margin: 10px auto;
+    border-collapse: collapse;
+}
+
+table.board td {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ccc; 
+    background-color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+table.board td:hover {
+    transform: scale(1.1);
+    background-color: #e0e0e0;
+}
+
+table.board tr:first-child td {
+    border-top: 3px solid #333;
+}
+table.board tr:last-child td {
+    border-bottom: 3px solid #333;
+}
+table.board td:first-child {
+    border-left: 3px solid #333;
+}
+table.board td:last-child {
+    border-right: 3px solid #333;
+}
+
